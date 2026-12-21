@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded photographs and personal data
+storage/
+uploads/
+student_data/
+face_embeddings/
+
+# ML models
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+*.log
